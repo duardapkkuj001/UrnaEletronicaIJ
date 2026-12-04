@@ -8,7 +8,7 @@ import javax.sound.sampled.Clip;
 import javax.sound.sampled.LineEvent;
 
 /**
- * Toca os sons da urna (arquivos .wav dentro do pacote urna.sons).
+ * Toca os sons da urna (arquivos .wav)
  */
 public class Sons {
 
