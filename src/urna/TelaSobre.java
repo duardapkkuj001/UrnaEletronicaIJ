@@ -20,7 +20,7 @@ public class TelaSobre extends JFrame {
     public TelaSobre() {
         setLayout(new BorderLayout());
 
-        // Criação dos componentes (troque os textos pelos SEUS dados)
+        // Criação dos componentes
         lbTitulo = new JLabel("Urna Eletrônica - Simulador", JLabel.CENTER);
         lbTitulo.setFont(new Font("Arial", Font.BOLD, 20));
         lbTitulo.setForeground(Color.WHITE);
