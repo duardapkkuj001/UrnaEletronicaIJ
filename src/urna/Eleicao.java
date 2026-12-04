@@ -13,7 +13,7 @@ public class Eleicao {
         votosBrancos = 0;
         votosNulos = 0;
 
-        // Candidatos FICTÍCIOS: troque pelos da sua turma ou cidade
+        // candidatos
         candidatos.add(new Candidato("11", "Darth Vader", "Partido do Império Galáctico", "/urna/imagens/11.png"));
         candidatos.add(new Candidato("22", "Princesa Leia", "Partido da Aliança Rebelde", "/urna/imagens/22.png"));
         candidatos.add(new Candidato("33", "R2D2", "Partido dos Droides", "/urna/imagens/33.png"));
